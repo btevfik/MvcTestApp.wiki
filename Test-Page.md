@@ -1,4 +1,3 @@
 example code: 
 
- var x = new Object();
-
+    var x = new Object();
